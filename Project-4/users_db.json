@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "role": "admin",
+      "salt_b64": "ASZdeJnwt97N8KLo18tvbQ==",
+      "hash_b64": "fH6RR7RXK0/51e7S+lw12UftqGS/UpRco6qIe/38pIU="
+    },
+    {
+      "username": "asha",
+      "role": "user",
+      "salt_b64": "pD4j0AqihTjbJ74YURcGgw==",
+      "hash_b64": "yB/jHKOBUtRZnVwGZVphNN98BxhDd7cxTN9euMcQU+I="
+    },
+    {
+      "username": "guest",
+      "role": "user",
+      "salt_b64": "Sgm3QuCHEwThnpXvVq3kwA==",
+      "hash_b64": "2Je3QL59bKWJMAGNGQ/4U4R2JAX1riNerLJDjQJsAX8="
+    }
+  ]
+}
